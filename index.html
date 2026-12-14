@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://connect.facebook.net" crossorigin />
   <link rel="dns-prefetch" href="https://connect.facebook.net" />
 
-  <!-- Meta Pixel Code (Quad Pixel Tracking: 1772759943801625, 1921547002553870, 1209914738660321 & 2359502918180205) -->
+  <!-- Meta Pixel Code (Triple Pixel Tracking: 2359502918180205, 1921547002553870 & 1677569870678609) -->
   <script>
     !function(f,b,e,v,n,t,s)
     {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -20,17 +20,16 @@
     s.parentNode.insertBefore(t,s)}(window, document,'script',
     'https://connect.facebook.net/en_US/fbevents.js');
 
-    const LOCKED_PIXEL_IDS = ['1772759943801625', '1921547002553870', '1209914738660321', '2359502918180205'];
+    const LOCKED_PIXEL_IDS = ['2359502918180205', '1921547002553870', '1677569870678609'];
     LOCKED_PIXEL_IDS.forEach((pixelId) => {
       fbq('init', pixelId);
     });
     fbq('track', 'PageView');
   </script>
   <noscript>
-    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1772759943801625&ev=PageView&noscript=1" />
-    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1921547002553870&ev=PageView&noscript=1" />
-    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1209914738660321&ev=PageView&noscript=1" />
     <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2359502918180205&ev=PageView&noscript=1" />
+    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1921547002553870&ev=PageView&noscript=1" />
+    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1677569870678609&ev=PageView&noscript=1" />
   </noscript>
   <!-- End Meta Pixel Code -->
 
@@ -708,7 +707,7 @@
 
     <!-- Flash Sale Strip -->
     <div class="cf-flash-bar" id="flashSaleBar">
-      <span class="cf-flash-label">⚡ FLASH SALE — ₹199 ONLY (85% OFF)</span>
+      <span class="cf-flash-label">⚡ FLASH SALE — ₹99 ONLY (86% OFF)</span>
       <span class="cf-flash-timer" id="flashCountdown">14:59</span>
     </div>
 
@@ -797,18 +796,18 @@ Get instant access to a massive collection of Hindi entertainment and viral albu
   <!-- Recent Purchase Notification ("Abhi Isne Khareeda") -->
   <div class="cf-purchase-toast" id="recentPurchaseToast" aria-live="polite">
     <span class="cf-toast-dot"></span>
-    <span id="recentPurchaseText">Abhi Amit (Jaipur) ne ₹199 ka bundle khareeda</span>
+    <span id="recentPurchaseText">Abhi Amit (Jaipur) ne ₹99 ka bundle khareeda</span>
   </div>
 
-  <!-- Always-Visible Fixed Bottom Bar (Amount total + ₹1299 ₹199 + Discount + BUY NOW ->) -->
+  <!-- Always-Visible Fixed Bottom Bar (Amount total + ₹699 ₹99 + Discount + BUY NOW ->) -->
   <div class="cf-sticky-bar" id="alwaysBuyNowBar">
     <div class="cf-sticky-inner">
       <div class="cf-amount-row">
         <span class="cf-amount-label">Amount total</span>
         <div class="cf-amount-values">
-          <span class="cf-sticky-mrp" id="stickyMrpText">₹1299</span>
-          <span class="cf-sticky-price" id="stickyPriceText">₹199</span>
-          <span class="cf-sticky-discount" id="stickyDiscountText">85% OFF</span>
+          <span class="cf-sticky-mrp" id="stickyMrpText">₹699</span>
+          <span class="cf-sticky-price" id="stickyPriceText">₹99</span>
+          <span class="cf-sticky-discount" id="stickyDiscountText">86% OFF</span>
         </div>
       </div>
       <button type="button" class="cf-sticky-btn" id="stickyBuyBtn" onclick="triggerDirectCashfreeCheckout()">
@@ -834,8 +833,8 @@ Get instant access to a massive collection of Hindi entertainment and viral albu
     // LOCKED TECHNICAL INTEGRATIONS (Protected & Hard-Coded)
     // =========================================================================
     const LOCKED_CONFIG = Object.freeze({
-      cashfreePaymentUrl: "https://payments.cashfree.com/forms/abccbaAsdf",
-      pixelIds: ["1772759943801625", "1921547002553870", "1209914738660321", "2359502918180205"],
+      cashfreePaymentUrl: "https://superprofile.bio/vp/Apoem?checkout=true",
+      pixelIds: ["2359502918180205", "1921547002553870", "1677569870678609"],
       deliveryLinkBase64: "aHR0cHM6Ly9kcml2ZS5nb29nbGUuY29t",
       flashSaleSeconds: 15 * 60 // 15 minutes flash sale countdown
     });
@@ -844,8 +843,8 @@ Get instant access to a massive collection of Hindi entertainment and viral albu
 
     const DEFAULT_STATE = {
       title: "BIGGEST VIRAL VIDEO BUNDLE",
-      price: 199,
-      mrp: 1299,
+      price: 99,
+      mrp: 699,
       creatorName: "Pritam mishara",
       creatorBio: "Welcome to my SuperProfile! 🚀",
       unlockBadgeText: "Unlocks Digital Products",
@@ -856,22 +855,22 @@ Get instant access to a massive collection of Hindi entertainment and viral albu
         "1,00,000+ Entertainment Viral Albums (50,000+ Albums Collection)",
         "Available in HINDI",
         "Instant Access right after payment",
-        "One-Time Payment (85% Special Offer: INR 1299 -> INR 199/-)",
+        "One-Time Payment (86% Special Offer: INR 699 -> INR 99/-)",
         "Viral & Trending Content Collection",
-        "HOW TO ACCESS:\n1. Click on \"Buy now\" and complete the ₹199 one-time payment.\n2. Get instant access to your bundle link/channel immediately after checkout.",
+        "HOW TO ACCESS:\n1. Click on \"Buy now\" and complete the ₹99 one-time payment.\n2. Get instant access to your bundle link/channel immediately after checkout.",
         "NOTE: This is a digital access bundle. Please ensure you use and share content responsibly in accordance with applicable platform rules and rights."
       ],
       dpPath: "./Dp.PNG",
       bannerPath: "./banner.PNG",
       previewPath: "./Preview1.JPG",
       testimonials: [
-        "Rahul Sharma | Worth every rupee of ₹199. Folders are neatly sorted and easy to browse.",
+        "Rahul Sharma | Worth every rupee of ₹99. Folders are neatly sorted and easy to browse.",
         "Hardik mehara | The variety is insane. Huge collection ready to use without wasting time.",
         "Raj share | This bundle saved me so much time! Instant access and great value."
       ],
       faqs: [
         "How will I get the bundle after payment? | Once your payment is completed, you are redirected back to this page where your Google Drive access link unlocks automatically.",
-        "Is this a one-time payment of ₹199? | Yes, it is a one-time payment of ₹199 with no recurring subscription.",
+        "Is this a one-time payment of ₹99? | Yes, it is a one-time payment of ₹99 with no recurring subscription.",
         "Can I access it on my mobile phone? | Yes, you can open and download files directly on Android, iPhone, or desktop via Google Drive."
       ]
     };
@@ -907,7 +906,7 @@ Get instant access to a massive collection of Hindi entertainment and viral albu
       if (isRedirectingToCheckout) return;
       isRedirectingToCheckout = true;
 
-      const amountVal = Number(state.price) || 199;
+      const amountVal = Number(state.price) || 99;
       trackMetaEvent("InitiateCheckout", {
         value: amountVal,
         currency: "INR",
@@ -993,7 +992,7 @@ Get instant access to a massive collection of Hindi entertainment and viral albu
         } catch (e) {}
 
         trackMetaEvent("Purchase", {
-          value: Number(state.price) || 199,
+          value: Number(state.price) || 99,
           currency: "INR",
           content_name: state.title
         });
@@ -1097,9 +1096,9 @@ Get instant access to a massive collection of Hindi entertainment and viral albu
     }
 
     function renderStorefront() {
-      const priceNum = Number(state.price) || 199;
-      const mrpNum = Number(state.mrp) || 1299;
-      const discountPct = mrpNum > priceNum ? Math.round(((mrpNum - priceNum) / mrpNum) * 100) : 85;
+      const priceNum = Number(state.price) || 99;
+      const mrpNum = Number(state.mrp) || 699;
+      const discountPct = mrpNum > priceNum ? Math.round(((mrpNum - priceNum) / mrpNum) * 100) : 86;
 
       document.title = `${state.title} — ${state.creatorName}`;
       document.getElementById("productTitle").textContent = state.title;
